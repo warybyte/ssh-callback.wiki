@@ -15,7 +15,7 @@ Requirements:
 * NetCat (nc) on remote device
 
 Here is how I loaded this in my /etc/rc.local file to run at boot time:
-
+``
    (
    until ping -nq -c3 8.8.8.8; do
      sleep 5
@@ -23,7 +23,7 @@ Here is how I loaded this in my /etc/rc.local file to run at boot time:
    #
    /bin/bash /root/callback.sh
    )&
-
+``
 If all goes well, you should be able to verify the connection on home server using netstat, then connect to the reverse tunnel using SSH to localhost <whatever-port>.
 
 USE SSH KEYS!!!!! You should be doing this anyway, but it's really the only way this is going to work without some physical access.
